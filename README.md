@@ -1,5 +1,7 @@
 # Code Hub
 
+> [Illustrated case study](https://github.com/3bdomos2afa/3bdomos2afa/blob/main/work/code-hub.md): what the project does, implementation choices and links into the source.
+
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An interactive hub for learning to code: practice challenges, a built-in code playground, and a library of programming books, with user accounts and an admin dashboard.
