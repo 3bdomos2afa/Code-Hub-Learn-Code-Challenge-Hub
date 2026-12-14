@@ -12,6 +12,16 @@ An interactive hub for learning to code: practice challenges, a built-in code pl
 - Authentication and user profiles (Supabase)
 - Admin dashboard for managing challenges and books
 
+## How the project is organized
+
+| Area | Technology | Implementation |
+| :--- | :--- | :--- |
+| Front end | TypeScript, React, Vite | Page-based UI for challenges, courses, lessons, books, profiles, a leaderboard and the playground |
+| Navigation and UI | React Router, Tailwind CSS, shadcn/ui | Routes and reusable components for each learning area |
+| Data and accounts | Supabase, TanStack Query | Authentication and app data; availability depends on the configured backend |
+
+Start with [the route map](src/App.tsx), browse the [page components](src/pages), or see [the Supabase integration](src/integrations/supabase). A successful front-end build does not verify live account access or backend permissions.
+
 ## Preview
 
 ![Local production build preview](docs/preview.svg)
